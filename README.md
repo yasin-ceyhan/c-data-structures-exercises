@@ -1,23 +1,89 @@
-# LinkedListWidthCHomeWorkes
-Linked List, queue ve stack yapısı ile ilgili örnekler.
+# C Data Structures Exercises
 
-## ODEV 1
-1) Belirli bir öğenin bağlantılı listede olup olmadığını test edin. Yani öğe 4 ve liste [1,4,2,5] ise, metot true değerini döndürür; öğe 6 ve liste [1,4,2,5] ise metot false değerini döndürür.
+C programlama dili kullanılarak geliştirilen temel veri yapıları ve algoritma alıştırmaları.
 
-## ODEV 2
-2) Bağlantılı listeden bir öğenin ilk örneğini silin. Yani öğe 7 ise ve liste [1,3,7,4,3,7,2], sonuç [1,3,4,3,7,2] olur.
+Bu depo; özellikle tek yönlü bağlı listeler (Singly Linked List), dinamik bellek yönetimi ve işaretçi (Pointer) kullanımı üzerine hazırlanmış uygulama ve ödevleri içerir.
 
-## ODEV 3
-3) Bağlantılı listedeki bir öğenin tüm tekrarlarını silin. Yani öğe 7 ise ve liste [1,3,7,4,3,7,2], sonuç [1,3,4,3,2] olur.
+## Proje İçeriği
 
-## ODEV 4
-4) Belirli bir öğenin bağlantılı bir listede kaç kez oluştuğunu sayın. Yani öğe 7 ise ve liste [1,3,7,4,3,7,2] ise sonuç 2'dir.
+### Linked List Uygulaması
 
-## ODEV 5
-5) Bir öğe ve bağlantılı bir liste verildiğinde, öğenin listedeki ilk geçtiği konumu döndürün, yoksa eğer -1 dönsün. Yani öğe 5 ise ve liste [2,4,5,8,1,5,3] ise, sonuç 2'dir.
+`linkedList.c` dosyasında menü tabanlı bir konsol uygulaması bulunmaktadır.
 
-## ODEV 6
-6) Bağlantılı bir liste ve bir sayı verildiğinde, numarayı listedeki tüm numaralara ekleyin; sayı 20 ve liste [1,5,12,9,7,16], sonuç ise [21,25,32,29,27,36] oluyor.
+Desteklenen işlemler:
 
-## ODEV 7
-7) Bağlı bir liste ve iki öğe verildiğinde, ikinci öğeyi ilk öğenin her geçtiği yerden sonra ekleyin listede. Yani liste [2,4,3,2,8,2,5,1,2] ise ve öğeler 2 ve 10 ise sonuç şöyle olur [2,10,4,3,2,10,8,2,10,5,1,2,10].
+- Bağlı listenin başına eleman ekleme
+- Bağlı listenin sonuna eleman ekleme
+- Belirli bir konuma eleman ekleme
+- Belirli bir konumdaki elemanı silme
+- Değerine göre ilk eşleşen elemanı silme
+- Bağlı listeyi görüntüleme
+
+### Bağlı Liste Ödevleri
+
+| Dosya | Açıklama |
+|---|---|
+| `odev1.c` | Listede eleman arama |
+| `odev2.c` | İlk eşleşen elemanı silme |
+| `odev3.c` | Tüm eşleşen elemanları silme |
+| `odev4.c` | Eleman tekrar sayısını bulma |
+| `odev5.c` | Elemanın ilk bulunduğu indeksi bulma |
+| `odev6.c` | Listedeki tüm elemanlara sabit bir sayı ekleme |
+
+## Kullanılan Teknolojiler
+
+- **Programlama Dili:** C
+- **Standart Kütüphaneler:** `stdio.h`, `stdlib.h`, `stdbool.h`, `locale.h`
+- **Bellek Yönetimi:** `malloc()` ve `free()`
+- **Veri Yapıları:** Singly Linked List
+
+## Proje Yapısı
+
+```text
+c-data-structures-exercises/
+│
+├── linkedList.c
+├── odev1.c
+├── odev2.c
+├── odev3.c
+├── odev4.c
+├── odev5.c
+├── odev6.c
+├── odev7.c
+├── queue.c
+├── stack.c
+├── struct.c
+└── README.md
+```
+
+## Derleme ve Çalıştırma
+
+Projeyi derlemek için GCC gibi bir C derleyicisi kullanılabilir.
+
+Örnek olarak bağlı liste uygulamasını derlemek:
+
+```bash
+gcc linkedList.c -o linkedList
+```
+
+Linux ortamında çalıştırmak:
+
+```bash
+./linkedList
+```
+
+Windows ortamında çalıştırmak:
+
+```bash
+linkedList.exe
+```
+
+Ödev dosyaları da ayrı ayrı derlenebilir. Örneğin:
+
+```bash
+gcc odev1.c -o odev1
+```
+
+## Amaç
+
+Bu çalışmaların amacı, temel veri yapılarının çalışma mantığını öğrenmek; işaretçiler, dinamik bellek yönetimi ve bağlı liste işlemleri üzerinde uygulama yaparak algoritmik problem çözme becerisini geliştirmektir.
